@@ -1,6 +1,6 @@
 ## Greetings
 
-## I am a young adult who you may see occasionally on the listed apps below, more commonly on others.
+I am a young adult who you may see occasionally on the listed apps below, more commonly on others.
 
 I am a male, who is nineteen years old
 
